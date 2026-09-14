@@ -1,0 +1,43 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model checkpoints
+*.pth
+*.pt
+checkpoints/
+
+# Images (don't commit large image files)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tiff
+images/
+data/*/*.jpg
+data/*/*.jpeg
+data/*/*.png
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+data/
+checkpoints/
+__pycache__/
+*.pth
+*.csv
